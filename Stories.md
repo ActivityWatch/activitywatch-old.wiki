@@ -2,7 +2,7 @@
 
 Which stories to pick largely depends on what scope the application will have in the future. This is basically a "do everything" vs "do one thing and do it well". The application is obviously likely to go in the latter direction, the question then becomes which thing it is that we should do well. That thing should probably be collection of raw data, transforming and aggregating that data could always be done in the future (by the coming super-intelligent AI of your imagination), while collecting data from the past is not possible.
 
-In the cases where logging all raw data becomes prohibitively storage-expensive we could do in-application transformations of the data. An example is the AFKLogger which takes mouse & keyboard input and tries to figure out directly if the user is AFK instead of collecting all mouse & keyboard activity for a future program to infer if the user is AFK or not. But even in this case it wouldn't be prohibitively expensive to simply log all input (or at least mouse-movement/sec (in px) or keyboard-presses/sec)
+In the cases where logging all raw data becomes prohibitively storage-expensive we could do in-application transformations of the data. An example is the AFKWatcher which takes mouse & keyboard input and tries to figure out directly if the user is AFK instead of collecting all mouse & keyboard activity for a future program to infer if the user is AFK or not. But even in this case it wouldn't be prohibitively expensive to simply log all input (or at least mouse-movement/sec (in px) or keyboard-presses/sec)
 
 #### Must have
  - Log activity
