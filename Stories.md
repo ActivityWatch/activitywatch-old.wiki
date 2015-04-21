@@ -1,6 +1,10 @@
 
     NOTE: This is expected to be moved to Trello
 
+**Important**
+
+Which stories to pick largely depends on what scope the application will have in the future. This is basically a "do everything" vs "do one thing and do it well". The application is obviously likely to go in the latter direction, the question then becomes which thing it is that we should do well. That thing should probably be collection of raw data, transforming and aggregating that data could always be done in the future (by the coming super-intelligent AI of your imagination), while collecting data from the past is not possible.
+
 #### Must have
  - Log activity
  - Label AFK/away time
