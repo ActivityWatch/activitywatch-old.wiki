@@ -1,0 +1,1 @@
+Find recognized and active tickets [**here**](https://github.com/ErikBjare/activitywatch/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3Aicebox+).
