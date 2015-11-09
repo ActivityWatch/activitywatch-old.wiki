@@ -26,4 +26,6 @@ Using the REST API one can also create two types of objects used for interaction
  - **Resources** make data in the available via REST (could be a PubSub with WebSockets)
    - There could be a simple kind of resource that simply returns a copy of the internal state of a configured agent (or published every event sent to a specific agent). Very useful for logging.
 
+Take a look at the Zenobase API for inspiration.
+
 All REST APIs could potentially also be written using WebSockets and therefore we should try to write code in such a manner that the same methods can easily be applied to WebSockets later.
